@@ -116,7 +116,7 @@ export default function Home() {
             <div className="relative">
               <div className="absolute -left-5 top-8 hidden h-24 w-24 border-l border-t border-[#156047]/45 lg:block" />
               <Image
-                src="/images/laudos-hero.webp"
+                src="/images/laudos-hero-v2.webp"
                 alt="Produto Laudos.AI mostrando laudo estruturado, exames anonimizados e revisão por IA"
                 width={1792}
                 height={1024}
@@ -157,7 +157,7 @@ export default function Home() {
       <section id="governanca" className="bg-[#151815] px-5 py-20 text-[#f6f2ea] sm:px-8 lg:px-10">
         <div className="mx-auto grid max-w-[1320px] items-center gap-10 lg:grid-cols-[1.12fr_0.88fr]">
           <Image
-            src="/images/laudos-governanca.webp"
+            src="/images/laudos-governanca-v2.webp"
             alt="Governança de laudos com auditoria, versões e checklist de qualidade"
             width={1400}
             height={1050}
@@ -219,7 +219,7 @@ export default function Home() {
               ))}
             </div>
             <Image
-              src="/images/laudos-fluxo.webp"
+              src="/images/laudos-fluxo-v2.webp"
               alt="Fluxo Laudos.AI de ingestão, inferência, laudo estruturado, revisão e monitoramento"
               width={1500}
               height={1000}
