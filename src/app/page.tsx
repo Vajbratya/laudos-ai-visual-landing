@@ -113,7 +113,7 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="relative lg:-mr-24">
+            <div className="relative">
               <div className="absolute -left-5 top-8 hidden h-24 w-24 border-l border-t border-[#156047]/45 lg:block" />
               <Image
                 src="/images/laudos-hero.webp"
